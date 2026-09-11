@@ -82,7 +82,7 @@ print(xor_decrypt(encrypted_flag, key))
 **Output / Flag:**
 
 ```
-Holberton{fibonacci_slow_computation_optimization}
+Holberton{keystore_is_not_as_safe_as_u_think!}
 ```
 
 ## Challenges Faced
